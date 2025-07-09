@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @NATANIM MASRESHA
 - 👀 I’m interested in WEB AND BACKEND DEVELOPMENT
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on PROJECTS  THAT  SOLVE PROBLEMS AND MAKE DIFFERENCE 
+- 🌱 I’m currently studing computer science ...
+- 💞️
 - 📫 How to reach me ...
 
 
