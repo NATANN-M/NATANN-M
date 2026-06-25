@@ -11,7 +11,7 @@
 
 ## 🚀 About Me
 
-- 🔭 Currently working on **ArifMenu**
+- 🔭 Currently working on **Backend Development**
 - 🌱 Learning **System Design & Cloud Technologies**
 - 💻 Passionate about Backend Development
 - 📫 Reach me: **natanimmasresha18@gmail.com**
@@ -50,7 +50,7 @@
 
 ### Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 
 ---
 
@@ -96,27 +96,20 @@
 
 ---
 
-## 🐍 Contribution Snake Animation
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/NATANN-M/NATANN-M/output/github-contribution-grid-snake.svg" />
-
-</div>
 
 ---
 
 ## 💻 Featured Projects
+
+
+### 🎟️ Convene Event Management System
+Event recommendation and ticketing platform.
 
 ### 🏠 EthioHomes
 Property listing and management platform built with ASP.NET Core MVC.
 
 ### 🍽️ ArifMenu
 QR-based restaurant and hotel menu management system.
-
-### 🎟️ Smart Event Management System
-Event recommendation and ticketing platform.
-
 ---
 
 ## 👀 Profile Views
