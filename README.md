@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Natanim Masresha</h1>
+<h1 align="center">Hi , I'm Natanim Masresha</h1>
 <h3 align="center">Backend Developer | .NET Developer | Software Engineer</h3>
 
 <div align="center">
